@@ -1,85 +1,85 @@
 {
-  "best_model": "TF-IDF + Logistic Regression",
+  "best_model": "MARBERTv2 (fine-tuned)",
   "stats": {
-    "raw_rows": 7998,
-    "clean_rows": 7998,
-    "removed_rows": 0,
+    "raw_rows": 99999,
+    "clean_rows": 99993,
+    "removed_rows": 6,
     "exact_duplicates": 0,
     "conflicting_duplicates": 0,
-    "train": 6398,
-    "validation": 800,
-    "test": 800,
-    "transformer_train_rows": 2000,
+    "train": 79994,
+    "validation": 9999,
+    "test": 10000,
+    "transformer_train_rows": 30000,
     "ajgt_tweets": 1800
   },
   "results": {
     "TF-IDF + Logistic Regression": {
-      "Val macro-F1": 0.6552,
-      "Test accuracy": 0.62,
-      "Test macro-F1": 0.6166,
-      "F1 Mixed": 0.502,
-      "F1 Negative": 0.6727,
-      "F1 Positive": 0.6753
+      "Val macro-F1": 0.6815,
+      "Test accuracy": 0.6865,
+      "Test macro-F1": 0.6858,
+      "F1 Mixed": 0.591,
+      "F1 Negative": 0.7385,
+      "F1 Positive": 0.7278
     },
     "BiLSTM": {
-      "Val macro-F1": 0.6506,
-      "Test accuracy": 0.62,
-      "Test macro-F1": 0.6193,
-      "F1 Mixed": 0.542,
-      "F1 Negative": 0.6604,
-      "F1 Positive": 0.6556
+      "Val macro-F1": 0.6858,
+      "Test accuracy": 0.6847,
+      "Test macro-F1": 0.6852,
+      "F1 Mixed": 0.6,
+      "F1 Negative": 0.7295,
+      "F1 Positive": 0.7261
     },
     "BiGRU": {
-      "Val macro-F1": 0.6244,
-      "Test accuracy": 0.5925,
-      "Test macro-F1": 0.5934,
-      "F1 Mixed": 0.5498,
-      "F1 Negative": 0.6352,
-      "F1 Positive": 0.5953
+      "Val macro-F1": 0.6774,
+      "Test accuracy": 0.6817,
+      "Test macro-F1": 0.6788,
+      "F1 Mixed": 0.5764,
+      "F1 Negative": 0.7314,
+      "F1 Positive": 0.7285
     },
     "MARBERTv2 (fine-tuned)": {
-      "Val macro-F1": 0.5928,
-      "Test accuracy": 0.6012,
-      "Test macro-F1": 0.5887,
-      "F1 Mixed": 0.4257,
-      "F1 Negative": 0.6716,
-      "F1 Positive": 0.6689
+      "Val macro-F1": 0.7293,
+      "Test accuracy": 0.7403,
+      "Test macro-F1": 0.7403,
+      "F1 Mixed": 0.6476,
+      "F1 Negative": 0.7906,
+      "F1 Positive": 0.7829
     }
   },
   "dialect": {
     "TF-IDF + Logistic Regression": {
-      "Reviews accuracy (Pos vs Neg)": 0.8424,
-      "AJGT accuracy": 0.6533,
-      "Drop (points)": 18.9068,
-      "AJGT macro-F1": 0.6472,
-      "Tweets the model would call Mixed": 0.2044
+      "Reviews accuracy (Pos vs Neg)": 0.8813,
+      "AJGT accuracy": 0.7006,
+      "Drop (points)": 18.0783,
+      "AJGT macro-F1": 0.7001,
+      "Tweets the model would call Mixed": 0.2083
     },
     "BiLSTM": {
-      "Reviews accuracy (Pos vs Neg)": 0.7917,
-      "AJGT accuracy": 0.59,
-      "Drop (points)": 20.1745,
-      "AJGT macro-F1": 0.5811,
-      "Tweets the model would call Mixed": 0.1272
+      "Reviews accuracy (Pos vs Neg)": 0.8629,
+      "AJGT accuracy": 0.6783,
+      "Drop (points)": 18.4553,
+      "AJGT macro-F1": 0.6767,
+      "Tweets the model would call Mixed": 0.1411
     },
     "BiGRU": {
-      "Reviews accuracy (Pos vs Neg)": 0.758,
-      "AJGT accuracy": 0.6472,
-      "Drop (points)": 11.0752,
-      "AJGT macro-F1": 0.6472,
-      "Tweets the model would call Mixed": 0.1961
+      "Reviews accuracy (Pos vs Neg)": 0.859,
+      "AJGT accuracy": 0.6578,
+      "Drop (points)": 20.1208,
+      "AJGT macro-F1": 0.6551,
+      "Tweets the model would call Mixed": 0.1722
     },
     "MARBERTv2 (fine-tuned)": {
-      "Reviews accuracy (Pos vs Neg)": 0.8218,
-      "AJGT accuracy": 0.8472,
-      "Drop (points)": -2.5459,
-      "AJGT macro-F1": 0.847,
-      "Tweets the model would call Mixed": 0.0389
+      "Reviews accuracy (Pos vs Neg)": 0.9092,
+      "AJGT accuracy": 0.8639,
+      "Drop (points)": 4.5352,
+      "AJGT macro-F1": 0.8638,
+      "Tweets the model would call Mixed": 0.1211
     }
   },
   "challenge_accuracy": {
-    "TF-IDF + Logistic Regression": "88%",
-    "BiLSTM": "75%",
-    "BiGRU": "62%",
-    "MARBERTv2 (fine-tuned)": "75%"
+    "TF-IDF + Logistic Regression": "94%",
+    "BiLSTM": "81%",
+    "BiGRU": "88%",
+    "MARBERTv2 (fine-tuned)": "88%"
   }
 }

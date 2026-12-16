@@ -1,13 +1,13 @@
 | Model | Val macro-F1 | Test accuracy | Test macro-F1 | F1 Mixed | F1 Negative | F1 Positive |
 |---|---|---|---|---|---|---|
-| TF-IDF + Logistic Regression | 65.5% | 62.0% | 61.7% | 50.2% | 67.3% | 67.5% |
-| BiLSTM | 65.1% | 62.0% | 61.9% | 54.2% | 66.0% | 65.6% |
-| BiGRU | 62.4% | 59.2% | 59.3% | 55.0% | 63.5% | 59.5% |
-| MARBERTv2 (fine-tuned) | 59.3% | 60.1% | 58.9% | 42.6% | 67.2% | 66.9% |
+| TF-IDF + Logistic Regression | 68.1% | 68.7% | 68.6% | 59.1% | 73.8% | 72.8% |
+| BiLSTM | 68.6% | 68.5% | 68.5% | 60.0% | 73.0% | 72.6% |
+| BiGRU | 67.7% | 68.2% | 67.9% | 57.6% | 73.1% | 72.8% |
+| MARBERTv2 (fine-tuned) | 72.9% | 74.0% | 74.0% | 64.8% | 79.1% | 78.3% |
 
 | Model | Reviews accuracy (Pos vs Neg) | AJGT accuracy | Drop (points) | AJGT macro-F1 | Tweets the model would call Mixed |
 |---|---|---|---|---|---|
-| TF-IDF + Logistic Regression | 84.2% | 65.3% | 18.9 | 0.647 | 20.4% |
-| BiLSTM | 79.2% | 59.0% | 20.2 | 0.581 | 12.7% |
-| BiGRU | 75.8% | 64.7% | 11.1 | 0.647 | 19.6% |
-| MARBERTv2 (fine-tuned) | 82.2% | 84.7% | -2.5 | 0.847 | 3.9% |
+| TF-IDF + Logistic Regression | 88.1% | 70.1% | 18.1 | 0.700 | 20.8% |
+| BiLSTM | 86.3% | 67.8% | 18.5 | 0.677 | 14.1% |
+| BiGRU | 85.9% | 65.8% | 20.1 | 0.655 | 17.2% |
+| MARBERTv2 (fine-tuned) | 90.9% | 86.4% | 4.5 | 0.864 | 12.1% |

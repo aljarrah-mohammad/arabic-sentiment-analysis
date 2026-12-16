@@ -4,21 +4,21 @@ Sentiment classification (**Mixed, Negative, Positive**) of Arabic reviews with 
 tested on **Jordanian-dialect tweets**, with a Streamlit app (single text with word-level explanations, and batch CSV scoring).
 
 ## Highlights
-- **Best model:** TF-IDF + Logistic Regression, **62.0% test accuracy** and **61.7% macro-F1** on 800 unseen reviews
+- **Best model:** MARBERTv2 (fine-tuned), **74.0% test accuracy** and **74.0% macro-F1** on 10,000 unseen reviews
 - Four models compared on the same split: TF-IDF + Logistic Regression, BiLSTM, BiGRU, MARBERTv2 (fine-tuned)
 - **Dialect test:** accuracy on Jordanian tweets (AJGT) versus in-domain reviews, see the table below
 - Data audit: 0 duplicate and 0 conflicting-label reviews found and removed before splitting
 - Cleaning keeps negation words and emojis; the common "remove Arabic stop-words" step is deliberately **not** used because it deletes negation (لا، لم، لن، ما)
 
-## Results (test set, 800 reviews)
+## Results (test set, 10,000 reviews)
 | Model | Val macro-F1 | Test accuracy | Test macro-F1 | F1 Mixed | F1 Negative | F1 Positive |
 |---|---|---|---|---|---|---|
-| TF-IDF + Logistic Regression | 65.5% | 62.0% | 61.7% | 50.2% | 67.3% | 67.5% |
-| BiLSTM | 65.1% | 62.0% | 61.9% | 54.2% | 66.0% | 65.6% |
-| BiGRU | 62.4% | 59.2% | 59.3% | 55.0% | 63.5% | 59.5% |
-| MARBERTv2 (fine-tuned) | 59.3% | 60.1% | 58.9% | 42.6% | 67.2% | 66.9% |
+| TF-IDF + Logistic Regression | 68.1% | 68.7% | 68.6% | 59.1% | 73.8% | 72.8% |
+| BiLSTM | 68.6% | 68.5% | 68.5% | 60.0% | 73.0% | 72.6% |
+| BiGRU | 67.7% | 68.2% | 67.9% | 57.6% | 73.1% | 72.8% |
+| MARBERTv2 (fine-tuned) | 72.9% | 74.0% | 74.0% | 64.8% | 79.1% | 78.3% |
 
-Model selection used the **validation** set; the test set was used once for these numbers. The transformer was fine-tuned on 2,000 of the 6,398 training reviews to keep Colab time reasonable.
+Model selection used the **validation** set; the test set was used once for these numbers. The transformer was fine-tuned on 30,000 of the 79,994 training reviews to keep Colab time reasonable.
 
 ![Model comparison](reports/model_comparison.png)
 ![Confusion matrices](reports/confusion_matrices.png)
@@ -28,10 +28,10 @@ Models were trained on reviews only. AJGT (1,800 tweets, Positive/Negative) meas
 
 | Model | Reviews accuracy (Pos vs Neg) | AJGT accuracy | Drop (points) | AJGT macro-F1 | Tweets the model would call Mixed |
 |---|---|---|---|---|---|
-| TF-IDF + Logistic Regression | 84.2% | 65.3% | 18.9 | 0.647 | 20.4% |
-| BiLSTM | 79.2% | 59.0% | 20.2 | 0.581 | 12.7% |
-| BiGRU | 75.8% | 64.7% | 11.1 | 0.647 | 19.6% |
-| MARBERTv2 (fine-tuned) | 82.2% | 84.7% | -2.5 | 0.847 | 3.9% |
+| TF-IDF + Logistic Regression | 88.1% | 70.1% | 18.1 | 0.700 | 20.8% |
+| BiLSTM | 86.3% | 67.8% | 18.5 | 0.677 | 14.1% |
+| BiGRU | 85.9% | 65.8% | 20.1 | 0.655 | 17.2% |
+| MARBERTv2 (fine-tuned) | 90.9% | 86.4% | 4.5 | 0.864 | 12.1% |
 
 ![Dialect gap](reports/dialect_gap.png)
 
