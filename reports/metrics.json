@@ -1,0 +1,85 @@
+{
+  "best_model": "TF-IDF + Logistic Regression",
+  "stats": {
+    "raw_rows": 7998,
+    "clean_rows": 7998,
+    "removed_rows": 0,
+    "exact_duplicates": 0,
+    "conflicting_duplicates": 0,
+    "train": 6398,
+    "validation": 800,
+    "test": 800,
+    "transformer_train_rows": 2000,
+    "ajgt_tweets": 1800
+  },
+  "results": {
+    "TF-IDF + Logistic Regression": {
+      "Val macro-F1": 0.6552,
+      "Test accuracy": 0.62,
+      "Test macro-F1": 0.6166,
+      "F1 Mixed": 0.502,
+      "F1 Negative": 0.6727,
+      "F1 Positive": 0.6753
+    },
+    "BiLSTM": {
+      "Val macro-F1": 0.6506,
+      "Test accuracy": 0.62,
+      "Test macro-F1": 0.6193,
+      "F1 Mixed": 0.542,
+      "F1 Negative": 0.6604,
+      "F1 Positive": 0.6556
+    },
+    "BiGRU": {
+      "Val macro-F1": 0.6244,
+      "Test accuracy": 0.5925,
+      "Test macro-F1": 0.5934,
+      "F1 Mixed": 0.5498,
+      "F1 Negative": 0.6352,
+      "F1 Positive": 0.5953
+    },
+    "MARBERTv2 (fine-tuned)": {
+      "Val macro-F1": 0.5928,
+      "Test accuracy": 0.6012,
+      "Test macro-F1": 0.5887,
+      "F1 Mixed": 0.4257,
+      "F1 Negative": 0.6716,
+      "F1 Positive": 0.6689
+    }
+  },
+  "dialect": {
+    "TF-IDF + Logistic Regression": {
+      "Reviews accuracy (Pos vs Neg)": 0.8424,
+      "AJGT accuracy": 0.6533,
+      "Drop (points)": 18.9068,
+      "AJGT macro-F1": 0.6472,
+      "Tweets the model would call Mixed": 0.2044
+    },
+    "BiLSTM": {
+      "Reviews accuracy (Pos vs Neg)": 0.7917,
+      "AJGT accuracy": 0.59,
+      "Drop (points)": 20.1745,
+      "AJGT macro-F1": 0.5811,
+      "Tweets the model would call Mixed": 0.1272
+    },
+    "BiGRU": {
+      "Reviews accuracy (Pos vs Neg)": 0.758,
+      "AJGT accuracy": 0.6472,
+      "Drop (points)": 11.0752,
+      "AJGT macro-F1": 0.6472,
+      "Tweets the model would call Mixed": 0.1961
+    },
+    "MARBERTv2 (fine-tuned)": {
+      "Reviews accuracy (Pos vs Neg)": 0.8218,
+      "AJGT accuracy": 0.8472,
+      "Drop (points)": -2.5459,
+      "AJGT macro-F1": 0.847,
+      "Tweets the model would call Mixed": 0.0389
+    }
+  },
+  "challenge_accuracy": {
+    "TF-IDF + Logistic Regression": "88%",
+    "BiLSTM": "75%",
+    "BiGRU": "62%",
+    "MARBERTv2 (fine-tuned)": "75%"
+  }
+}

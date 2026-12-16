@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.tsv
+outputs/
+models/transformer/
+models/*.joblib
+models/*.keras
+.env
+*.log

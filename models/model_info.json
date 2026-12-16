@@ -1,0 +1,9 @@
+{
+  "best_model": "TF-IDF + Logistic Regression",
+  "classes": [
+    "Mixed",
+    "Negative",
+    "Positive"
+  ],
+  "transformer": "UBC-NLP/MARBERTv2"
+}
