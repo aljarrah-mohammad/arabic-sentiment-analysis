@@ -72,3 +72,4 @@ streamlit run app.py        # needs models/ from the notebook (transformer or tf
 
 ## Author
 Omar Alshorman · [LinkedIn](https://www.linkedin.com/in/omar-alshorman-388936221/)
+Mohammad Aljarrah‏ · [LinkedIn](https://www.linkedin.com/in/mohammed-aljarrah-27a622243/)
